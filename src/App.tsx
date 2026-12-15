@@ -247,7 +247,9 @@ function PadContent({ phase, last, round, avg }: { phase: Phase; last: number | 
             <p className="mx-auto mt-5 max-w-md text-mist">
               Tap to start. Wait for the pad to flash cyan, then tap as fast as you can. {ROUNDS} rounds.
             </p>
-            <p className="mt-7 inline-flex rounded-full bg-white px-6 py-3 font-semibold text-night">Tap <span className="hidden sm:inline">or press Space </span>to start</p>
+            <p className="mt-7 inline-block rounded-full bg-white px-6 py-3 font-semibold text-night">
+              Tap <span className="hidden sm:inline">or press Space </span>to start
+            </p>
           </>
         )
       case 'waiting':
